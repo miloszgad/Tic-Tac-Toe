@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <script defer src="3t.js"></script>
+    <link rel="stylesheet" href="3t.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <div class="website">
+    <div class="sidebar">
+        <button class="addPlayers" type="button">START GAME</button>
+        <div class="currentPlayer"></div>
+
+        <dialog id="playersCreator">
+            <h1>Add Players</h1>
+            <form>
+                <label for="player1">Player1 (X): </label>
+                <input type="text" id="player1" name="player1" required>
+                <label for="player2">Player2 (O):</label>
+                <input type="text" id="player2" name="player2" required>
+
+                <button type="submit" class="confirmPlayers">Confirm</button>
+            </form>
+        </dialog>
+    </div>
+    <div class="mainbar">
+        <div class="welcome">
+            Welcome to <span class="gameName1">TIC TAC TOE!</span> Have a nice <span class="gameName2">GAME!</span>
+        </div>
+        <div class="gameTable">
+           <div class="cell"></div>
+           <div class="cell"></div>
+           <div class="cell"></div>
+           <div class="cell"></div>
+           <div class="cell"></div>
+           <div class="cell"></div>
+           <div class="cell"></div>
+           <div class="cell"></div>
+           <div class="cell"></div>
+        </div>
+        <div class="congrats"></div>
+    </div>
+   </div>
+</body>
+</html>

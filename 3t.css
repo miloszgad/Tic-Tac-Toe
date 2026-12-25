@@ -1,0 +1,99 @@
+body {
+  font-family: "Space Grotesk", sans-serif;
+  background-color: rgb(16, 19, 28);
+  color: rgb(241, 245, 249);
+  margin: 0;
+}
+
+.website {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 5fr;
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(27, 32, 48);
+    align-items: center;
+    min-width: 200px;
+    padding: 5px;
+}
+
+.mainbar {
+    display: grid;
+    grid-template-rows: 1fr 7fr 1fr;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+}
+
+.congrats {
+    font-size: 25px;
+    text-align: center;
+}
+
+.x {
+    color: rgb(0, 229, 195);
+}
+
+.o {
+    color: rgb(167, 139, 250);
+}
+
+.gameTable {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    border: 3px solid rgb(241, 245, 249);
+    background-color: rgb(241, 245, 249);
+    width: 600px;
+    height: 600px;
+    align-self: center;
+}
+
+.cell {
+    border: 3px solid white;
+    background-color: rgb(37, 45, 64);
+    cursor: pointer;
+    text-align: center;
+    font-size: 150px;
+}
+
+.cell:hover {
+    background-color: rgb(37, 45, 64, 0.95);
+}
+
+.addPlayers {
+    border: 2px solid rgb(241, 245, 249);
+    background-color: rgb(28, 35, 50);
+    color:  rgb(241, 245, 249);
+    font-family: "Space Grotesk", sans-serif;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    width: 140px;
+    height: 40px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.addPlayers:hover {
+    background-color: rgb(108, 115, 127);
+}
+
+.welcome {
+    font-size: 28px;
+    text-align: center;
+    margin: 5px;
+}
+
+.gameName1 {
+    color: rgb(0, 229, 195);
+}
+
+.gameName2 {
+    color: rgb(167, 139, 250);
+}
+
